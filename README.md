@@ -1,104 +1,188 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:123047,100:087e8b&height=210&section=header&text=Vaishnavi%20Vinnu&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Junior%20DevOps%20%26%20Cloud%20Engineer&descSize=18&descColor=7de3ed&descAlignY=60" width="100%" alt="Vaishnavi Vinnu — Junior DevOps and Cloud Engineer"/><a href="https://github.com/vinnu091">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=45D6E8&center=true&vCenter=true&width=700&height=45&lines=Building+and+automating+cloud+infrastructure;Learning+by+building+real-world+DevOps+projects;Linux+%7C+Docker+%7C+Kubernetes+%7C+AWS;Automate.+Deploy.+Improve." alt="Typing introduction"/>
-</a><p>
-  <a href="https://github.com/vinnu091?tab=followers">
-    <img src="https://img.shields.io/github/followers/vinnu091?style=for-the-badge&logo=github&label=Followers&color=168aad" alt="GitHub followers"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=vinnu091&style=for-the-badge&color=168aad&label=PROFILE+VIEWS" alt="Profile views"/>
-  <a href="mailto:vinvyshnavi.23055@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-168aad?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/vinnu-vaishnavi-66ab62341">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p></div>👋 About Me
-I'm Vaishnavi Vinnu, a Junior DevOps and Cloud Engineer based in Bengaluru, India. I'm interested in building reliable infrastructure, automating workflows, and learning how applications move from development to production.
-- 🎓 Python Full Stack with DevOps Intern at Pyspiders
-- ☁️ Exploring AWS and cloud architecture
-- 🔁 Working with CI/CD, containerization, and Infrastructure as Code
-- 🔐 Learning DevSecOps practices and GitOps workflows
-- 📈 Interested in monitoring, observability, and automation
-"If you do it twice, automate it."
-
-🧰 Tech Stack
-Cloud
-
-
-<img src="https://skillicons.dev/icons?i=aws" alt="AWS"/>
-
-DevOps, CI/CD & Containers
-
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,argo" alt="Docker, Kubernetes, Jenkins, GitHub Actions and Argo CD"/>
-
-Infrastructure as Code & Configuration Management
-
-
-<img src="https://skillicons.dev/icons?i=terraform,ansible" alt="Terraform and Ansible"/>
-
-Operating Systems, Scripting & Version Control
-
-
-<img src="https://skillicons.dev/icons?i=linux,bash,python,git,github" alt="Linux, Bash, Python, Git and GitHub"/>
-
-Security & Monitoring
-
-
-<img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Prometheus and Grafana"/>
-
-
-Also exploring SonarQube, Trivy, and OWASP Dependency-Check.
-🚀 Featured Projects
-1. End-to-End Kubernetes DevSecOps Pipeline on AWS EKS
-Tools: AWS EKS · Terraform · Jenkins · Argo CD · Docker · SonarQube · Trivy
-- Provisioned a multi-AZ EKS cluster using parameterized Terraform and an S3 remote backend.
-- Configured Argo CD auto-sync to support GitOps-based deployments.
-- Built an 11-stage Jenkins pipeline with security and quality checks using SonarQube, OWASP Dependency-Check, and Trivy.
-- Reduced the reported pipeline execution time from approximately 14 minutes to 9 minutes.
-🔗 View project repository
-2. CI/CD Pipeline with DevSecOps and Observability
-Tools: AWS EC2 · Jenkins · Maven · SonarQube · Nexus · Trivy · Kubernetes · Prometheus · Grafana
-- Set up an AWS EC2 environment for Jenkins, SonarQube, and Nexus, alongside a Kubernetes cluster.
-- Created a 14-stage Jenkins pipeline integrating build, security scanning, quality gates, and deployment.
-- Configured Kubernetes RBAC and namespace isolation.
-- Added Prometheus and Grafana monitoring with Node Exporter and Blackbox Exporter.
-🔗 View project repository
-3. Website Uptime Monitor
-Tools: AWS Lambda · EventBridge · DynamoDB · SNS · API Gateway · S3
-- Built a serverless website-monitoring solution with checks every five minutes.
-- Created a dashboard to display uptime information.
-- Configured email alerts using Amazon SNS.
-4. Student Management Web Application on AWS
-Tools: Python · Flask · Docker · EC2 · ALB · RDS · S3 · Lambda · CloudWatch
-- Deployed a Flask application on AWS using EC2, an Application Load Balancer, and RDS MySQL.
-- Used public and private subnets in a VPC.
-- Implemented event-driven S3-to-Lambda processing.
-- Containerized the application with Docker.
-🔗 View project repository
-📊 GitHub Overview
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vinnu091&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinnu091&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-</div><div align="center">
-  <img src="https://streak-stats.demolab.com?user=vinnu091&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</div>🎯 Currently Learning & Working Towards
-- ☁️ Deepening my AWS cloud architecture knowledge
-- ☸️ Learning advanced Kubernetes concepts, including Helm and service mesh
-- 🤖 Building projects that combine AI and AWS
-- 🤝 Contributing to open-source projects
-- 💼 Growing towards a Junior DevOps / Cloud Engineer role
-🤝 Let's Connect
-I'm always happy to connect with people working in DevOps, Cloud, AWS, and open source.
-<p>
-  <a href="https://www.linkedin.com/in/vinnu-vaishnavi-66ab62341">
-    <img src="https://img.shields.io/badge/LinkedIn-Vaishnavi%20Vinnu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:vinvyshnavi.23055@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Send%20an%20email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/vinnu091">
-    <img src="https://img.shields.io/badge/GitHub-vinnu091-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p><div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:087e8b,50:123047,100:0d1117&height=110&section=footer" width="100%" alt="Footer banner"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,45:1c3f60,100:087e8b&height=230&section=header&text=Vyshnavi%20Vinnu&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=DEVOPS%20ENGINEER%20%7C%20AUTOMATE%20%E2%80%A2%20DEPLOY%20%E2%80%A2%20SCALE&descSize=16&descColor=7de3ed&descAlignY=60" alt="Vyshnavi Vinnu — DevOps Engineer"/>
+
+<br/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=1000&color=42D6E8&center=true&vCenter=true&width=760&height=48&lines=Building+reliable+cloud+infrastructure;Automating+CI%2FCD+pipelines;Containers+%7C+Kubernetes+%7C+Infrastructure+as+Code;Monitor.+Improve.+Repeat." alt="Typing introduction"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/vinnu091">
+  <img src="https://img.shields.io/github/followers/vinnu091?style=flat-square&logo=github&label=Followers&color=087e8b&labelColor=101827" alt="GitHub followers"/>
+</a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=vinnu091&style=flat-square&color=087e8b&label=PROFILE+VIEWS" alt="Profile views"/>
+&nbsp;
+<a href="mailto:vinnu091@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Get%20in%20touch-087e8b?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/vinnu-vaishnavi-66ab62341">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
 </div>
+
+---
+
+## 01 / ABOUT ME
+
+```yaml
+name:         Vyshnavi Vinnu
+username:     vinnu091
+role:         DevOps Engineer
+location:     India 🇮🇳
+
+focus:
+  - CI/CD pipelines
+  - Containerization & orchestration
+  - Infrastructure as Code
+  - Monitoring & observability
+
+currently_learning:
+  - Cloud Architecture ☁️
+  - Advanced Kubernetes ☸️
+  - GitOps & DevSecOps 🔐
+
+philosophy:   "If you do it twice, automate it."
+fun_fact:     "I debug with console.log and I'm not ashamed 😄"
+```
+
+## 02 / DEVOPS WORKFLOW
+
+<div align="center">
+
+<img src="./assets/devops-pipeline.svg" width="100%" alt="DevOps toolchain: Linux, Git, GitHub, Docker, Jenkins, Kubernetes, Terraform, Ansible, Prometheus and Grafana"/>
+
+<br/>
+
+**LINUX** &nbsp;→&nbsp; **GIT** &nbsp;→&nbsp; **GITHUB** &nbsp;→&nbsp; **DOCKER** &nbsp;→&nbsp; **JENKINS**  
+**KUBERNETES** &nbsp;→&nbsp; **TERRAFORM** &nbsp;→&nbsp; **ANSIBLE** &nbsp;→&nbsp; **PROMETHEUS** &nbsp;→&nbsp; **GRAFANA**
+
+</div>
+
+## 03 / TECH STACK
+
+<div align="center">
+
+| **FOUNDATION** | **CONTAINERS & CI/CD** |
+|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=linux,git,github,bash" alt="Linux, Git, GitHub, Bash"/> | <img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions" alt="Docker, Jenkins, GitHub Actions"/> |
+| **Linux · Git · GitHub · Bash** | **Docker · Jenkins · GitHub Actions** |
+
+<br/>
+
+| **ORCHESTRATION & IaC** | **MONITORING & OBSERVABILITY** |
+|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=kubernetes,terraform,ansible" alt="Kubernetes, Terraform, Ansible"/> | <img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Prometheus, Grafana"/> |
+| **Kubernetes · Terraform · Ansible** | **Prometheus · Grafana** |
+
+<br/>
+
+| **SCRIPTING & DEVELOPER TOOLS** |
+|:---:|
+| <img src="https://skillicons.dev/icons?i=python,vscode,postman" alt="Python, VS Code, Postman"/> |
+| **Python · VS Code · Postman** |
+
+</div>
+
+## 04 / GITHUB OVERVIEW
+
+<div align="center">
+
+<img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub profile details"/>
+
+<br/>
+
+<img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub statistics"/>
+<img width="49%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories by language"/>
+
+<br/>
+
+<img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used commit languages"/>
+<img width="49%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time"/>
+
+</div>
+
+## 05 / STREAK & CONTRIBUTIONS
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=vinnu091&theme=tokyonight&hide_border=true&background=0d1117&ring=22d3ee&fire=ff6b35&currStreakLabel=22d3ee&sideLabels=22d3ee&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub contribution streak"/>
+
+<br/><br/>
+
+<img width="94%" src="https://ghchart.rshah.org/22d3ee/vinnu091" alt="GitHub contribution calendar"/>
+
+</div>
+
+## 06 / CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vinnu091&theme=react-dark&bg_color=0d1117&hide_border=true&color=22d3ee&line=0ea5e9&point=22d3ee&area=true" alt="GitHub contribution activity graph"/>
+
+<br/>
+
+<!-- Snake animation is generated by the workflow and stored on the output branch. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vinnu091/vinnu091/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vinnu091/vinnu091/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/vinnu091/vinnu091/output/github-contribution-grid-snake-dark.svg"/>
+</picture>
+
+</div>
+
+## 07 / RECENT ACTIVITY
+
+<!-- Auto-updated by the workflow. Keep these marker lines unchanged. -->
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+## 08 / 2026 GOALS
+
+<div align="center">
+
+| | GOAL |
+|:---:|:---|
+| ✅ | Build & automate 5+ end-to-end CI/CD pipelines |
+| ☸️ | Deploy production-style apps on Kubernetes |
+| 🏗️ | Provision cloud infrastructure with Terraform & Ansible |
+| 📈 | Set up full monitoring stacks with Prometheus & Grafana |
+| ☁️ | Master Cloud Architecture (AWS/GCP) |
+| 🔐 | Learn DevSecOps & GitOps practices |
+| 🤝 | Contribute to 10+ open source projects |
+
+</div>
+
+## 09 / LET'S CONNECT
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/vinnu-vaishnavi-66ab62341">
+  <img src="https://img.shields.io/badge/LinkedIn-Vyshnavi%20Vinnu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://twitter.com/vinnu091">
+  <img src="https://img.shields.io/badge/Twitter-@vinnu091-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
+</a>
+<br/><br/>
+<a href="mailto:vinnu091@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+&nbsp;
+<a href="https://github.com/vinnu091">
+  <img src="https://img.shields.io/badge/GitHub-vinnu091-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+*Always learning. Always building. Always automating.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:087e8b,50:1c3f60,100:0b132b&height=120&section=footer" alt="Footer wave"/>
+
+</div>
+
